@@ -2,7 +2,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=500&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Early-career+researcher+in+cognitive+neuroscience;EEG+measurement+and+memory;International+Master+of+Memory" />
-
+<br>
 <a href="mailto:nominnorovpil@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
